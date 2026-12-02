@@ -1,13 +1,23 @@
-### Hi there, I'm Arun 👋
+### Hi, I'm Arun 👋 — Automotive Domain Specialist & AI Solutions Consultant
 
-I am an AI & Machine Learning Engineer transitioning from [Automotive]. I specialize in building practical, end-to-end machine learning solutions and deploying them.
+Combining deep **automotive manufacturing and engineering expertise** with modern **Computer Vision and Machine Learning** to build practical, high-ROI quality inspection and predictive analytics systems for industry.
 
-- 🔭 I’m currently working on: Building more end-to-end ML projects and exploring LLMs
-- 🌱 I’m currently learning: Python, Scikit-Learn, and Streamlit
-- 💬 Ask me about: AI, Machine Learning, and transitioning into tech
-- 📫 How to reach me: aroon.t@gmail.com
+* 🏭 **Domain Focus:** Automated Visual Quality Inspection, Zero-PPM Defect Detection, and Industrial AI Pilots
+* 🛠️ **Core Stack:** `Python` | `Computer Vision (CNNs)` | `TensorFlow / Keras` | `Pandas` | `NumPy` | `Scikit-Learn` | `Streamlit` | `Git`
+* 📫 **Contact:** aroon.t@gmail.com
 
-**My Tech Stack:**
-Python | Pandas | NumPy | Scikit-Learn | Streamlit | Git
-**Check out my live deployed projects below! 👇**
-*   **[🩺 Diabetes Risk Predictor](https://nsymphony-acfrlvnw6cgzdldpak7psh.streamlit.app)** - An end-to-end Machine Learning web app that predicts diabetes risk based on patient clinical data (built with Python, Scikit-Learn, and Streamlit).
+---
+
+### 🚀 Featured Live AI Solutions
+
+#### 1. ⚙️ **[Automotive Spark Plug AI Quality Inspector](https://streamlit.app)** *(Computer Vision)*
+An automated assembly-line visual inspection prototype built with Convolutional Neural Networks (CNNs) to detect surface fouling, electrode wear, and structural anomalies in real time.
+* 📂 **[View Source Code & 4-Week Plant Pilot Roadmap](https://github.com)**
+
+#### 2. 🩺 **[Diabetes Risk Predictor](https://streamlit.app)** *(Predictive Machine Learning)*
+An end-to-end Machine Learning web app that predicts diabetes risk based on patient clinical data (built with Python, Scikit-Learn, and Streamlit).
+
+---
+
+### 🤝 Consulting & Collaboration
+Available for **offline-first AI quality inspection pilot projects**, manufacturing process automation consulting, and applied machine learning collaborations.
