@@ -10,11 +10,14 @@ Combining deep **automotive manufacturing and engineering expertise** with moder
 
 ### 🚀 Featured Live AI Solutions
 
-#### 1. ⚙️ **[Automotive Spark Plug AI Quality Inspector](https://streamlit.app)** *(Computer Vision)*
+#### 1. ⚙️ **[Automotive Spark Plug AI Quality Inspector](https://YOUR-ACTUAL-SPARK-PLUG-APP-LINK.streamlit.app)** *(Computer Vision)*
 An automated assembly-line visual inspection prototype built with Convolutional Neural Networks (CNNs) to detect surface fouling, electrode wear, and structural anomalies in real time.
-* 📂 **[View Source Code & 4-Week Plant Pilot Roadmap](https://github.com)**
+* 📂 **[View Source Code & 4-Week Plant Pilot Roadmap](https://github.com/Nsymphony/YOUR-SPARK-PLUG-REPO-NAME)**
 
-#### 2. 🩺 **[Diabetes Risk Predictor](https://streamlit.app)** *(Predictive Machine Learning)*
+#### 2. 📄 **[Chat with your PDF - RAG Chatbot](https://rag-chatbot-7p2mt49qxb1jn7sk3fnru.streamlit.app)** *(Generative AI)*
+A Generative AI application that allows users to upload PDF documents and ask questions based on the document's content (built with LangChain, Groq API, and Streamlit).
+
+#### 3. 🩺 **[Diabetes Risk Predictor](https://nsymphony-acfrlvnw6cgzdldpak7psh.streamlit.app)** *(Predictive Machine Learning)*
 An end-to-end Machine Learning web app that predicts diabetes risk based on patient clinical data (built with Python, Scikit-Learn, and Streamlit).
 
 ---
