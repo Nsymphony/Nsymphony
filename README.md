@@ -20,8 +20,10 @@ A Generative AI application that allows users to upload PDF documents and ask qu
 #### 3. 🩺 **[Diabetes Risk Predictor](https://nsymphony-acfrlvnw6cgzdldpak7psh.streamlit.app)** *(Predictive Machine Learning)*
 An end-to-end Machine Learning web app that predicts diabetes risk based on patient clinical data (built with Python, Scikit-Learn, and Streamlit).
 
-####4. 📊 Enterprise AI Vendor Due Diligence & TCO/ROI Framework (AI Governance & Procurement)
-A weighted 12-point evaluation scorecard and 3-year Total Cost of Ownership (TCO) financial model designed to assess legacy ERP/SAP integration readiness, data privacy (DPDP/GDPR), API usage caps, and commercial lock-in risks before enterprise AI procurement.-
+#### 4. 📊 Enterprise AI Vendor Due Diligence & TCO Model *(AI Governance & Procurement)*
+
+A structured 12-point evaluation scorecard and 3-year Total Cost of Ownership (TCO) financial model built to assess legacy ERP/SAP integration readiness, data privacy compliance (DPDP/GDPR), and commercial terms during AI software procurement.
+
 
 ### 🤝 Consulting & Collaboration
 Available for **offline-first AI quality inspection pilot projects**, manufacturing process automation consulting, and applied machine learning collaborations.
